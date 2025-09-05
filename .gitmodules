@@ -1,6 +1,6 @@
 [submodule "frontend/music"]
 	path = frontend/music
-	url = E:/QT6project/music/frontend/music
+	url = https://gitee.com/binyih/soulmusic.git
 [submodule "backend/demo"]
 	path = backend/demo
-	url = E:/QT6project/music/backend/demo
+	url = https://gitee.com/binyih/music_backend.git
